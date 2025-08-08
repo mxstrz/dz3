@@ -1,0 +1,26 @@
+/*  Селектори тегів */
+
+h2 {
+	background-color: aquamarine;
+}
+
+p {
+	background-color: rgb(255, 255, 255);
+}
+
+/* Селектори класів */
+.p-green {
+	background-color: rgb(255, 0, 200);
+}
+
+.p-green {
+	background-color: rgb(7, 53, 7);
+}
+
+
+
+/* Селектори по id */
+#last-par {
+	color:brown;
+	background-color: blue;
+}
